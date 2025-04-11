@@ -187,11 +187,9 @@ const Login = () => {
         </div>
       </LoginContain>
       <LoginFooter>
+ 
         <p>
-          POWERED BY: <span>Manthan IT Solutions</span>
-        </p>
-        <p>
-          POWERED BY: <span>It solutions</span>
+          POWERED BY: <span> second It solutions</span>
         </p>
       </LoginFooter>
     </>
