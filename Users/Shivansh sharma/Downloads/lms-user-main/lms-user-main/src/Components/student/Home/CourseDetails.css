@@ -1,0 +1,226 @@
+.course-details-container {
+  padding-top: 120px;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+}
+
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 60px; /* Adjust based on your navbar height */
+  background-color: white;
+  z-index: 1050; /* Ensure navbar is on top */
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.course-details-header {
+  position: fixed;
+  top: 64px;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background-color: #f4f4f4;
+  padding: 8px 16px;
+  border-bottom: 1px solid #e5e7eb;
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+  transition: left 0.2s ease-in-out, width 0.2s ease-in-out;
+}
+
+/* When drawer is open */
+.DrawerOpen .course-details-header {
+  width: calc(100% - 260px);
+  left: 260px;
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.title-section {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1;
+  align-items: center;
+  text-align: center;
+}
+
+.course-title {
+  font-weight: bold;
+  margin: 0;
+  text-align: center;
+  font-size: 1.1rem !important;
+}
+
+.back-button {
+  color: #ff4500 !important;
+  padding: 8px !important;
+  margin-left: 0 !important;
+  position: fixed;
+  left: -24px;
+    z-index: 110;
+}
+
+.back-button:hover {
+  background-color: rgba(255, 69, 0, 0.1) !important;
+}
+
+.breadcrumb-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(0, 0, 0, 0.87);
+  width: 100%;
+  font-size: 0.875rem;
+}
+
+.breadcrumb-container span {
+  margin-left: 4px;
+}
+
+.breadcrumb-link {
+  cursor: pointer;
+  font-weight: 500;
+  text-decoration: none !important;
+  transition: color 0.3s ease-in-out;
+  color: #666 !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.breadcrumb-link:hover {
+  text-decoration: underline !important;
+ 
+  background-color: transparent !important;
+}
+
+.course-details-content {
+  display: flex;
+  flex: 1;
+  flex-direction: row;
+  overflow: hidden;
+  background-color: #f9fafb;
+}
+
+.course-details-right {
+  flex: 1;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background-color: white;
+  margin: 1px;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+}
+
+.iframe-container {
+  flex: 1;
+  margin-top: 8px;
+  margin-bottom: 16px;
+}
+
+.iframe-container iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+/* Bottom Navigation */
+.bottom-navigation {
+  border-top: 1px solid #e5e7eb;
+  padding-top: 16px;
+  margin-top: auto;
+}
+
+.navigation-buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.navigation-buttons button {
+  min-width: 120px;
+}
+
+/* Style for the contained (Next) button */
+.navigation-buttons button[variant="contained"] {
+  background-color: #ff4500 !important;
+  color: white !important;
+}
+
+.navigation-buttons button[variant="contained"]:hover:not(:disabled) {
+  background-color: rgba(255, 69, 0, 0.9) !important;
+}
+
+/* Style for the outlined (Previous) button */
+.navigation-buttons button[variant="outlined"] {
+  border-color: #ff4500 !important;
+  color: #ff4500 !important;
+}
+
+.navigation-buttons button[variant="outlined"]:hover:not(:disabled) {
+  background-color: rgba(255, 69, 0, 0.1) !important;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+  .course-details-header {
+    width: 100%;
+    left: 0;
+  }
+
+  .DrawerOpen .course-details-header {
+    width: 100%;
+    left: 0;
+  }
+
+  .header-content {
+    padding: 0 8px;
+  }
+
+  .course-title {
+    font-size: 1rem !important;
+  }
+
+  .breadcrumb-container {
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .course-title {
+    font-size: 0.9rem !important;
+  }
+
+  .header-content {
+    gap: 4px;
+  }
+}
+.timer-container {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  min-width: 100px;
+}
+.timer-display {
+  display: inline;
+  font-weight: bold;
+  color: #ff4500;
+  font-size:1.1rem;
+  white-space: nowrap;
+  margin-left:0;
+}

@@ -1,0 +1,59 @@
+.dialog-paper {
+  border-radius: 16px;
+  padding: 16px;
+  width: 400px;
+}
+
+.dialog-title {
+  text-align: center;
+  position: relative;
+  padding-bottom: 16px;
+}
+
+.title-text {
+  font-weight: bold;
+  color: #ff4500;
+}
+
+.close-button {
+  position: absolute !important;
+  right: 15px;  
+    top: 8px; 
+  padding: 4px !important;
+}
+
+.dialog-content {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.icon-container {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background-color: rgba(255, 69, 0, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 16px;
+}
+
+.course-title {
+  font-weight: bold;
+  color: #333;
+}
+
+.course-duration {
+  color: rgba(0, 0, 0, 0.6);
+  margin-top: 8px;
+}
+
+.start-learning-button {
+  background-color: #ff4500 !important;
+}
+
+.start-learning-button:hover {
+  background-color: rgba(255, 69, 0, 0.9) !important;
+}
+
+

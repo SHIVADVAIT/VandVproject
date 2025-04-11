@@ -1,0 +1,73 @@
+.course-list-container {
+    flex: 1;
+    margin-left: 0;
+    padding: 16px;
+}
+
+.tab-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-start;
+    margin-bottom: 24px;
+    gap: 8px;
+}
+
+/* Default Button Style */
+.tab-button {
+    background-color: white !important;
+    color: #333 !important;
+    border: 1px solid #ddd !important;
+    text-transform: none;
+    transition: all 0.3s ease-in-out;
+}
+
+/* Active Tab Button */
+.tab-button.active {
+    background-color: #ff4500 !important;
+    color: white !important;
+    border-color: #ff4500 !important;
+}
+
+/* ✅ Hover Effect for Active Tab (Same as Start Button) */
+.tab-button.active:hover {
+    background-color: rgba(255, 69, 0, 0.85) !important;
+    box-shadow: 0px 6px 12px rgba(255, 69, 0, 0.5) !important;  /* Increased shadow */
+    transform: translateY(-2px) !important;  /* Slight lift effect */
+}
+
+/* Hover Effect for Inactive Tabs */
+.tab-button:hover:not(.active) {
+    background-color: rgba(255, 69, 0, 0.1) !important;
+    color: black !important;
+}
+
+/* ✅ "Start" and "Enroll Now" Button Styles */
+.start-button, .enroll-button {
+    background-color: #ff4500 !important;
+    color: white !important;
+    border: none !important;
+    text-transform: none;
+    transition: all 0.3s ease-in-out;
+    padding: 8px 16px;
+    border-radius: 4px;
+}
+
+/* ✅ Hover Effect for "Start" and "Enroll Now" */
+.start-button:hover, .enroll-button:hover {
+    background-color: rgba(255, 69, 0, 0.85) !important;
+    box-shadow: 0px 6px 12px rgba(255, 69, 0, 0.5) !important;  /* Same shadow as active tab */
+    transform: translateY(-2px) !important;  /* Lift effect */
+}
+
+/* Course Grid Layout */
+.course-grid {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+/* Fix Default Blue Links */
+a {
+    color: inherit !important;
+    text-decoration: none !important;
+}

@@ -1,0 +1,6 @@
+/* StudentHome.css */
+.student-home-container {
+    display: flex;
+    min-height: 100vh;
+  }
+  
