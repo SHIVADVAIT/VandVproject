@@ -15,6 +15,7 @@ const UserList = () => {
     { id: "Phone", label: "Phone", mediaModal: true },
     { id: "Email", label: "Email" },
     { id: "Status", label: "Status" },
+    { id: "Father's Name", label: "Father's Name" },
   ];
 
   // Sample users data

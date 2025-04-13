@@ -12,6 +12,7 @@ import UserList from "./Components/card/ActualTable";
 import MuiTable from "./Components/Table";
 import Mu from "./Components/CourseCategory";
 import Page from "./pages/Page";
+import AdminTicketDashboard from "./Components/AdminTicketDashboard";
 
 // Public routes (no authentication required)
 export const publicRoutes = [
@@ -50,6 +51,12 @@ element: <Page/>
   {
     path:"/mu",
     element: <Mu/>
+
+  },
+
+  {
+    path:"/muoo",
+    element: <AdminTicketDashboard/>
 
   }
   // { 
