@@ -214,7 +214,7 @@ export default function SearchComponent() {
 							value={toDropdownOpen ? toSearchTerm : toStation}
 							onChange={(e) => {
 								setToSearchTerm(e.target.value);
-								setToDropdownOpen(true);
+								setToDropdownOpen(true); 
 							}}
 							onFocus={() => {
 								setToDropdownOpen(true); 
